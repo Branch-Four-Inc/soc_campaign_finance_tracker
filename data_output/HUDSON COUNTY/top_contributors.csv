@@ -38,7 +38,7 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 446426,"La Pelusa, Gary Sr",Individual,"Rezk, Wagdi",2500.0,1
 446426,"La Pelusa, Gary Sr",Individual,"Hill, Lance",2500.0,1
 446426,"La Pelusa, Gary Sr",Business/Corp,Bayonne Bbq And More Corp,2500.0,1
-446426,"La Pelusa, Gary Sr",Business/Corp,A-1 Carma Inc,2500.0,1
+446426,"La Pelusa, Gary Sr",Individual,"Ayala, Mayra",2500.0,1
 448965,"Gerbasio, John",(Unknown),,0.0,0
 448966,"Tringali, Orietta",(Unknown),,0.0,0
 448967,"Clancy, James",(Unknown),,0.0,0
@@ -53,18 +53,26 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 459096,"Booker, Loyad",Individual,"Beskaly, John",2600.0,1
 459096,"Booker, Loyad",Individual,"Shai, Benhamid",2500.0,1
 459096,"Booker, Loyad",(Unknown),Jp Affordable Housing Squared,2500.0,1
-459284,"Baselice, Robert P",Business/Corp,Remington & Vernick & Arango Engineers Inc,500.0,1
-459284,"Baselice, Robert P",(Unknown),,0.0,0
+459284,"Baselice, Robert P",Individual,"Morales, Lester",5500.0,1
+459284,"Baselice, Robert P",Business/Corp,C & A Development Co.,5500.0,1
+459284,"Baselice, Robert P",Individual,"Rodriguez, Nairelys",5000.0,2
+459284,"Baselice, Robert P",Individual,"Lopez, Alan",5000.0,4
+459284,"Baselice, Robert P",Business/Corp,D Construction,5000.0,1
+459284,"Baselice, Robert P",Business/Corp,Hcdo,4000.0,1
+459284,"Baselice, Robert P",Individual,"Marotta, Neil",2500.0,1
+459284,"Baselice, Robert P",Individual,"Roth, Alan",2000.0,1
+459284,"Baselice, Robert P",Union,Pba 18A Good & Welfare,2000.0,2
+459284,"Baselice, Robert P",Individual,"Nazzal, Mohammad",2000.0,1
+459966,"O'Dea, William",Union PAC,Ua Plumbers Local 24 PAC,9000.0,3
 459966,"O'Dea, William",Union,Ibew Local Union #164 Cope Account,7500.0,2
-459966,"O'Dea, William",Union PAC,Ua Plumbers Local 24 PAC,6500.0,2
-459966,"O'Dea, William",Union PAC,Connell Foley PAC,5000.0,1
+459966,"O'Dea, William",Union PAC,Connell Foley PAC,7500.0,2
+459966,"O'Dea, William",Individual,"Panepinto, Joseph",3825.0,3
+459966,"O'Dea, William",Individual,"Beskaly, John",3000.0,2
 459966,"O'Dea, William",Union PAC,Uniformed Firefighters Assoc Of Jersey City PAC Fu Nd,2500.0,3
 459966,"O'Dea, William",Individual,"Samuel, David J",2500.0,1
 459966,"O'Dea, William",Union PAC,Operating Engineers Local 825 PAC And Education Co Mmittee,2500.0,1
 459966,"O'Dea, William",Union PAC,Iupat District Count 21 Nj PAC Formerly Dc 711 PAC  Fund,2500.0,1
-459966,"O'Dea, William",Individual,"Allan, Mahir",1600.0,1
-459966,"O'Dea, William",Individual,"Syed, Imitiaz A",1500.0,2
-459966,"O'Dea, William",Union,Steamfitters Local 475,1500.0,1
+459966,"O'Dea, William",Union,Ibew Local Union #164,2500.0,1
 459974,"Kopacz, Kenneth",Individual,"Mcgovern, Philip F Esq",6000.0,4
 459974,"Kopacz, Kenneth",Union,Ibew Local Union #164,5000.0,4
 459974,"Kopacz, Kenneth",Business/Corp,William J Guarini Inc,4500.0,2
@@ -85,16 +93,16 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 460816,"Romano, Anthony L Jr",Individual,"Amorosa, John",2600.0,1
 460816,"Romano, Anthony L Jr",Union PAC,Pipefitters Local Union 274 PAC,2000.0,2
 460816,"Romano, Anthony L Jr",Professional PAC,Jersey City Officers Association,2000.0,2
-461382,"Fife, James A",(Unknown),Harrison Firemans Benevolant Association,2400.0,3
+461382,"Fife, James A",(Unknown) | Union,Harrison Firemans Benevolant Association,2700.0,4
+461382,"Fife, James A",Individual,"Domuracki, Ted",2500.0,1
+461382,"Fife, James A",Individual,"Chen, John",2500.0,2
 461382,"Fife, James A",Individual,"Muniz, Joseph M",2300.0,4
 461382,"Fife, James A",Individual,"Lipski, Steve",2300.0,3
-461382,"Fife, James A",Business/Corp,"Remington & Vernic Engineers, Inc.",1000.0,1
-461382,"Fife, James A",Individual,"Miller, Richard",1000.0,1
-461382,"Fife, James A",Individual,"Matus, William",1000.0,1
-461382,"Fife, James A",Individual,"Dasaro, Michael C",1000.0,2
-461382,"Fife, James A",Individual,"Chen, John",1000.0,1
-461382,"Fife, James A",Individual,"Alamo, Luis",1000.0,1
-461382,"Fife, James A",Business/Corp,610 Wortington Realty Corp,1000.0,1
+461382,"Fife, James A",Individual,"Hochmeyer, Herman",2000.0,1
+461382,"Fife, James A",Individual,"Miller, Richard",1600.0,2
+461382,"Fife, James A",Individual,"Matus, Wilan",1500.0,1
+461382,"Fife, James A",Individual,"Santana, Peter P",1200.0,4
+461382,"Fife, James A",Individual,"Richard, Henry",1200.0,4
 465816,"Weimmer, Jacqueline",Individual,"Melms, William J",6100.0,3
 465816,"Weimmer, Jacqueline",(Unknown),Jacqueline Weimmer For Assembly,4836.0,1
 465816,"Weimmer, Jacqueline",Business/Corp,"Waters, Mcpherson, Mcneill Pc",3750.0,3
@@ -143,16 +151,16 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 481744,"Lucarelli, Lance",(Unknown),,0.0,0
 481935,"Theodoropoulos, Stathis",Business/Corp,Regular Democratic Organization Of Kearny,3100.0,1
 481935,"Theodoropoulos, Stathis",(Unknown),,0.0,0
-502634,"Ashe Nadrowski, Sharon",Individual,"Demarco, Joseph Esq",6000.0,2
+502634,"Ashe Nadrowski, Sharon",Individual,"Patel, Manmohan",6000.0,2
 502634,"Ashe Nadrowski, Sharon",Individual,"Van Sant, Jeff",5500.0,2
 502634,"Ashe Nadrowski, Sharon",Individual,"Smith, Edward G",5500.0,1
-502634,"Ashe Nadrowski, Sharon",Individual,"Patel, Manmohan",5500.0,1
 502634,"Ashe Nadrowski, Sharon",Business/Corp,Fairview Insurance Agency Associates Dba Foundatio N Risk Partners Corp,5500.0,1
+502634,"Ashe Nadrowski, Sharon",Individual,"Demarco, Joseph Esq",5500.0,3
 502634,"Ashe Nadrowski, Sharon",Candidate Committee,Committee To Elect Vincent Prieto,5500.0,1
+502634,"Ashe Nadrowski, Sharon",Business/Corp,"William J. Guarini, Inc",5200.0,1
 502634,"Ashe Nadrowski, Sharon",Business/Corp,William J Guarini Inc,5200.0,3
 502634,"Ashe Nadrowski, Sharon",Individual,"Wielkotz, Steve",5000.0,2
-502634,"Ashe Nadrowski, Sharon",Individual,"Scarinci, Donald Esq",5000.0,1
-502634,"Ashe Nadrowski, Sharon",Union,Ibew Local Union #164,5000.0,1
+502634,"Ashe Nadrowski, Sharon",(Unknown),South Asian Registration Initiative (Sari),5000.0,1
 502755,"Walker, Erica",(Unknown),,0.0,0
 502790,"Sabry Guirgis, David",Individual,"Gartland, Kevin",613.0,5
 502790,"Sabry Guirgis, David",Individual,"Kachmar, Joe",600.0,6
@@ -267,13 +275,13 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 503536,"Bautista, Ronald",Individual,"Working Families PAC, New Jersey",3000.0,1
 503536,"Bautista, Ronald",Individual,"Mullins, Tara",2000.0,2
 503536,"Bautista, Ronald",Individual,"David Sabry Guirgis, Election Fund Of",1750.0,1
+503536,"Bautista, Ronald",Individual,"Brewer, Megan",1700.0,3
 503536,"Bautista, Ronald",Individual,"United Adf, 32Bj",1500.0,1
 503536,"Bautista, Ronald",Individual,"Bautista, Ron",1080.0,18
+503536,"Bautista, Ronald",Individual,"Dicesare, Steven",1050.0,3
 503536,"Bautista, Ronald",Individual,"527 Account, Cwa Local 1037",1037.0,1
-503536,"Bautista, Ronald",Individual,"Ramos, Gabrielle",1000.0,1
-503536,"Bautista, Ronald",Individual,"Garcia, Andy",1000.0,1
-503536,"Bautista, Ronald",Individual,"274 PAC Fund, Pipefitters Local Union",1000.0,2
-503536,"Bautista, Ronald",Individual,"#164, Ibew, Local Union",1000.0,1
+503536,"Bautista, Ronald",Individual,"Williams, Ryan",1005.0,2
+503536,"Bautista, Ronald",Individual,"Vargas, Sunni",1000.0,1
 503558,"Sebik, John Milan",(Unknown),,0.0,0
 503570,"Zapata, George",(Unknown),,0.0,0
 503571,"Solano, Dennis",(Unknown),,0.0,0
@@ -288,10 +296,16 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 503573,Zapata Solano Bonilla & Theodoropoulos,Individual,"Alvarez, Veronica",1000.0,1
 503573,Zapata Solano Bonilla & Theodoropoulos,Political Party Cmte,Renato Da Silva For Council,750.0,1
 503573,Zapata Solano Bonilla & Theodoropoulos,Individual,"Theodoropoulos, Stathis A",550.0,2
+503579,"Johnson, Pam",Individual,"Johnson, Pamela",1500.0,1
 503579,"Johnson, Pam",Union,Cwa Local 1037-527 Account,1037.0,1
+503579,"Johnson, Pam",Union PAC,Ua Plumbers Local 24,1000.0,1
+503579,"Johnson, Pam",Professional PAC,New Jersey For Our Future Political Action Committ Ee,1000.0,1
+503579,"Johnson, Pam",Political Cmte,Cwa Political Education Committee,1000.0,1
+503579,"Johnson, Pam",Individual,"Boraie, Wasseem",1000.0,1
+503579,"Johnson, Pam",Union,32Bj United Adf,750.0,1
+503579,"Johnson, Pam",Professional PAC,Pams List,500.0,1
 503579,"Johnson, Pam",Business/Corp,Mervel Corporation,500.0,1
-503579,"Johnson, Pam",Individual,"Maldonado, Junior",250.0,1
-503579,"Johnson, Pam",(Unknown),,0.0,0
+503579,"Johnson, Pam",Individual,"Kelly, Brittany",300.0,1
 503610,"Cannata, John",(Unknown),,0.0,0
 503611,"Cabrera, Linda",(Unknown),,0.0,0
 503612,"Pinal, Richard",(Unknown),,0.0,0
@@ -334,9 +348,11 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 505315,"Manuel, Emily",(Unknown),,0.0,0
 505589,Zincavage & De Oliveira,(Unknown),,0.0,0
 505610,"Gillen, Tommy",(Unknown),,0.0,0
-505637,"Weiner, Aaron",Individual,"Weiner, Aaron",7000.0,1
+505637,"Weiner, Aaron",Individual,"Weiner, Aaron",17000.0,2
 505637,"Weiner, Aaron",Individual,"Weiner, Stuart",5000.0,1
 505637,"Weiner, Aaron",Individual,"Vishneva, Olga",2500.0,1
+505637,"Weiner, Aaron",Individual,"Beskaly, John",1000.0,1
+505637,"Weiner, Aaron",Individual,"Liles, Lathan",750.0,1
 505637,"Weiner, Aaron",Individual,"Shulman, Evett",500.0,1
 505637,"Weiner, Aaron",Individual,"Hyun, Tinh",500.0,1
 505637,"Weiner, Aaron",Individual,"Difo, Justinian",500.0,1
@@ -377,13 +393,34 @@ CandidateID,Candidate,Contributor Type,Contributor Name,Total Contributions,Numb
 509394,"Nguyen, Katherine",(Unknown),,0.0,0
 509395,"Khiry Gerbasio, Dina",(Unknown),,0.0,0
 509396,Patel Blount Morris & Rodriguez Education Matters,(Unknown),,0.0,0
-509500,Taube Verdibello Williams Walker For Stronger Schools,(Unknown),,0.0,0
+509500,Taube Verdibello Williams Walker For Stronger Schools,Candidate Committee,Election Fund Of Senator Raj Mukherji,5000.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Silverman, Paul",4000.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Chew, Wai-Sing",3000.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Aponte-Lipski, Yraida",2000.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Salia, Sumit",500.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Raithatha, Sunny",500.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Parker, Michael",500.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Goncalves, Alberto",500.0,1
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Doohan, Brendan",500.0,2
+509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,"Mccollow, Carly",400.0,1
 509537,Rodrigues & Elliott Cte,(Unknown),,0.0,0
 509625,Vogt Garcia Bahadur & Masongo Leadership That Listens Jc,(Unknown),,0.0,0
-509651,Dallara Oxman & Angley Together For Tomorrow,(Unknown),,0.0,0
-509711,Zapata & Bonilla,(Unknown),,0.0,0
+509651,Dallara Oxman & Angley Together For Tomorrow,Individual,"Copeland, Maura",500.0,1
+509651,Dallara Oxman & Angley Together For Tomorrow,Individual,"Bavifard, Amy",250.0,1
+509651,Dallara Oxman & Angley Together For Tomorrow,Individual,"Angley, Sharyn",200.0,1
+509711,Zapata & Bonilla,Individual,"Bonilla, Sarah",2314.0,2
+509711,Zapata & Bonilla,Individual,"Zapata, George A.",1467.0,1
+509711,Zapata & Bonilla,Individual,"Theodoropoulos, Stathis A",1250.0,1
+509711,Zapata & Bonilla,Individual,"Solano, Dennis",1150.0,1
+509711,Zapata & Bonilla,Individual,"Eckel, Eileen",1000.0,1
+509711,Zapata & Bonilla,Union,New Jersey State Firefighters Mutual Benevolent As Sociation,500.0,1
+509711,Zapata & Bonilla,Business/Corp,Neglia Group,500.0,1
+509711,Zapata & Bonilla,Individual,"Pettigrew, Laura",200.0,1
+509711,Zapata & Bonilla,Individual,"Placencia, Ana",50.0,1
+509711,Zapata & Bonilla,Individual,"Mccurrie, Susan A.",50.0,1
 509730,Cubberly Kopacz Hladik & Yacoub Together We Can 2026,(Unknown),,0.0,0
 509740,"Chan, Ki Sau",(Unknown),,0.0,0
 509755,Zincavage & De Oliveira Moving East Newark Forward,(Unknown),,0.0,0
 509819,"Landfield, Stephen",(Unknown),,0.0,0
 509868,"Martins, Janeth",(Unknown),,0.0,0
+509910,Paris Viscuso & Pettigrew,(Unknown),,0.0,0

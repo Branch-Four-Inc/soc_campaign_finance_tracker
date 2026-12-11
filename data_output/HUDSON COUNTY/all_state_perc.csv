@@ -20,7 +20,7 @@ CandidateID,Candidate,State,Amount
 446426,"La Pelusa, Gary Sr",CO,2000.0
 446426,"La Pelusa, Gary Sr",DC,500.0
 446426,"La Pelusa, Gary Sr",FL,150.0
-446426,"La Pelusa, Gary Sr",NJ,104473.99
+446426,"La Pelusa, Gary Sr",NJ,106973.99
 446426,"La Pelusa, Gary Sr",NY,3919.99
 446426,"La Pelusa, Gary Sr",PA,1250.0
 459096,"Booker, Loyad",CO,5500.0
@@ -28,11 +28,12 @@ CandidateID,Candidate,State,Amount
 459096,"Booker, Loyad",NJ,77000.0
 459096,"Booker, Loyad",NY,1250.0
 459096,"Booker, Loyad",PA,1125.0
-459284,"Baselice, Robert P",NJ,500.0
-459966,"O'Dea, William",CO,1000.0
+459284,"Baselice, Robert P",NJ,89550.0
+459966,"O'Dea, William",CO,1250.0
 459966,"O'Dea, William",FL,1500.0
-459966,"O'Dea, William",NJ,72389.0
+459966,"O'Dea, William",NJ,114689.0
 459966,"O'Dea, William",NY,3900.0
+459966,"O'Dea, William",PA,1500.0
 459974,"Kopacz, Kenneth",CO,1000.0
 459974,"Kopacz, Kenneth",MD,3500.0
 459974,"Kopacz, Kenneth",MS,300.0
@@ -46,7 +47,7 @@ CandidateID,Candidate,State,Amount
 460816,"Romano, Anthony L Jr",NY,1550.0
 460816,"Romano, Anthony L Jr",PA,2600.0
 461382,"Fife, James A",NH,400.0
-461382,"Fife, James A",NJ,48105.0
+461382,"Fife, James A",NJ,65080.0
 465816,"Weimmer, Jacqueline",NJ,82528.94
 465816,"Weimmer, Jacqueline",NY,1375.0
 465816,"Weimmer, Jacqueline",PA,875.0
@@ -57,12 +58,12 @@ CandidateID,Candidate,State,Amount
 466308,"Rodriguez, Caridad",NY,600.0
 466348,"Aponte-Lipski, Yraida",NJ,11450.0
 481935,"Theodoropoulos, Stathis",NJ,3100.0
-502634,"Ashe Nadrowski, Sharon",FL,8500.0
-502634,"Ashe Nadrowski, Sharon",MD,250.0
+502634,"Ashe Nadrowski, Sharon",FL,10000.0
+502634,"Ashe Nadrowski, Sharon",MD,4250.0
 502634,"Ashe Nadrowski, Sharon",NC,250.0
-502634,"Ashe Nadrowski, Sharon",NJ,170036.0
+502634,"Ashe Nadrowski, Sharon",NJ,253786.0
 502634,"Ashe Nadrowski, Sharon",NV,100.0
-502634,"Ashe Nadrowski, Sharon",NY,250.0
+502634,"Ashe Nadrowski, Sharon",NY,1250.0
 502634,"Ashe Nadrowski, Sharon",PA,5000.0
 502790,"Sabry Guirgis, David",DC,0.0
 502790,"Sabry Guirgis, David",IL,250.0
@@ -71,7 +72,7 @@ CandidateID,Candidate,State,Amount
 502790,"Sabry Guirgis, David",NY,2850.0
 502790,"Sabry Guirgis, David",WA,250.0
 502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,FL,900.0
-502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,NJ,148200.0
+502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,NJ,149200.0
 502876,"Elgarhi, Omar",NJ,31065.0
 502893,"Gullace, Salvatore",NJ,10000.0
 503036,Booker Carroll Rada Veloz Gullace & La Pelusa Team Booker,CO,7500.0
@@ -96,14 +97,24 @@ CandidateID,Candidate,State,Amount
 503444,"Valdez, Alex",NV,250.0
 503444,"Valdez, Alex",NY,550.0
 503458,Desmond Acosta Fiermonte & Lavelle,NJ,50363.71
-503536,"Bautista, Ronald",NJ,29797.0
+503536,"Bautista, Ronald",CA,250.0
+503536,"Bautista, Ronald",NJ,37152.0
+503536,"Bautista, Ronald",NV,100.0
 503536,"Bautista, Ronald",NY,4300.0
 503573,Zapata Solano Bonilla & Theodoropoulos,NJ,24057.1
 503573,Zapata Solano Bonilla & Theodoropoulos,PA,1000.0
-503579,"Johnson, Pam",NJ,1787.0
+503579,"Johnson, Pam",DC,1000.0
+503579,"Johnson, Pam",NJ,7712.0
+503579,"Johnson, Pam",NY,750.0
 504234,"Bennett, Lawrence M",FL,1000.0
 504234,"Bennett, Lawrence M",NJ,16146.01
 504234,"Bennett, Lawrence M",NY,1000.0
 504234,"Bennett, Lawrence M",PA,500.0
-505637,"Weiner, Aaron",NJ,16101.0
+505637,"Weiner, Aaron",NJ,27851.0
 505637,"Weiner, Aaron",NY,500.0
+509500,Taube Verdibello Williams Walker For Stronger Schools,NJ,20062.48
+509500,Taube Verdibello Williams Walker For Stronger Schools,NY,900.0
+509500,Taube Verdibello Williams Walker For Stronger Schools,PA,500.0
+509651,Dallara Oxman & Angley Together For Tomorrow,MD,500.0
+509651,Dallara Oxman & Angley Together For Tomorrow,NJ,450.0
+509711,Zapata & Bonilla,NJ,8535.68

@@ -6,7 +6,7 @@ CandidateID,Candidate,Contributor Location,Amount
 446421,"Perez, Juan  M",In-state,48800.0
 446421,"Perez, Juan  M",Out-of-state,8125.0
 446421,"Perez, Juan  M",Undisclosed,250.0
-446426,"La Pelusa, Gary Sr",In-state,104473.99
+446426,"La Pelusa, Gary Sr",In-state,106973.99
 446426,"La Pelusa, Gary Sr",Out-of-state,7819.99
 446426,"La Pelusa, Gary Sr",Undisclosed,125.0
 448965,"Gerbasio, John",Undisclosed,0.0
@@ -15,19 +15,17 @@ CandidateID,Candidate,Contributor Location,Amount
 448968,Gerbasio Tringali & Clancy,Undisclosed,0.0
 459096,"Booker, Loyad",In-state,77000.0
 459096,"Booker, Loyad",Out-of-state,9675.0
-459284,"Baselice, Robert P",In-state,500.0
-459284,"Baselice, Robert P",Undisclosed,0.0
-459966,"O'Dea, William",In-state,72389.0
-459966,"O'Dea, William",Out-of-state,6400.0
-459966,"O'Dea, William",Undisclosed,0.0
+459284,"Baselice, Robert P",In-state,89550.0
+459966,"O'Dea, William",In-state,114689.0
+459966,"O'Dea, William",Out-of-state,8150.0
 459974,"Kopacz, Kenneth",In-state,190150.0
 459974,"Kopacz, Kenneth",Out-of-state,8100.0
 459974,"Kopacz, Kenneth",Undisclosed,300.0
 460816,"Romano, Anthony L Jr",In-state,94900.87
 460816,"Romano, Anthony L Jr",Out-of-state,5150.0
-461382,"Fife, James A",In-state,48105.0
+461382,"Fife, James A",In-state,65080.0
 461382,"Fife, James A",Out-of-state,400.0
-461382,"Fife, James A",Undisclosed,0.0
+461382,"Fife, James A",Undisclosed,625.0
 465816,"Weimmer, Jacqueline",In-state,82528.94
 465816,"Weimmer, Jacqueline",Out-of-state,2250.0
 466032,"Turner, Richard F",Undisclosed,0.0
@@ -46,15 +44,15 @@ CandidateID,Candidate,Contributor Location,Amount
 481744,"Lucarelli, Lance",Undisclosed,0.0
 481935,"Theodoropoulos, Stathis",In-state,3100.0
 481935,"Theodoropoulos, Stathis",Undisclosed,0.0
-502634,"Ashe Nadrowski, Sharon",In-state,170036.0
-502634,"Ashe Nadrowski, Sharon",Out-of-state,14350.0
+502634,"Ashe Nadrowski, Sharon",In-state,253786.0
+502634,"Ashe Nadrowski, Sharon",Out-of-state,20850.0
 502634,"Ashe Nadrowski, Sharon",Undisclosed,250.0
 502755,"Walker, Erica",Undisclosed,0.0
 502790,"Sabry Guirgis, David",In-state,2112.51
 502790,"Sabry Guirgis, David",Out-of-state,3850.0
 502840,"Perry, Gene E",Undisclosed,0.0
 502841,"Bottino, Mark A",Undisclosed,0.0
-502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,In-state,148200.0
+502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,In-state,149200.0
 502842,Perry Bottino Salama Godesky & Gillen Team Sharon Cte,Out-of-state,900.0
 502876,"Elgarhi, Omar",In-state,31065.0
 502893,"Gullace, Salvatore",In-state,10000.0
@@ -88,17 +86,16 @@ CandidateID,Candidate,Contributor Location,Amount
 503499,"Hector, Lorgia",Undisclosed,0.0
 503500,"Jimenez, Karina",Undisclosed,0.0
 503501,"Patel, Kanaiyalal",Undisclosed,0.0
-503536,"Bautista, Ronald",In-state,29797.0
-503536,"Bautista, Ronald",Out-of-state,4300.0
-503536,"Bautista, Ronald",Undisclosed,0.0
+503536,"Bautista, Ronald",In-state,37152.0
+503536,"Bautista, Ronald",Out-of-state,4650.0
 503558,"Sebik, John Milan",Undisclosed,0.0
 503570,"Zapata, George",Undisclosed,0.0
 503571,"Solano, Dennis",Undisclosed,0.0
 503572,"Bonilla, Sarah",Undisclosed,0.0
 503573,Zapata Solano Bonilla & Theodoropoulos,In-state,24057.1
 503573,Zapata Solano Bonilla & Theodoropoulos,Out-of-state,1000.0
-503579,"Johnson, Pam",In-state,1787.0
-503579,"Johnson, Pam",Undisclosed,0.0
+503579,"Johnson, Pam",In-state,7712.0
+503579,"Johnson, Pam",Out-of-state,1750.0
 503610,"Cannata, John",Undisclosed,0.0
 503611,"Cabrera, Linda",Undisclosed,0.0
 503612,"Pinal, Richard",Undisclosed,0.0
@@ -134,7 +131,7 @@ CandidateID,Candidate,Contributor Location,Amount
 505315,"Manuel, Emily",Undisclosed,0.0
 505589,Zincavage & De Oliveira,Undisclosed,0.0
 505610,"Gillen, Tommy",Undisclosed,0.0
-505637,"Weiner, Aaron",In-state,16101.0
+505637,"Weiner, Aaron",In-state,27851.0
 505637,"Weiner, Aaron",Out-of-state,500.0
 507236,"Bystrowski, Dariusz",Undisclosed,0.0
 507242,"Tehfa, Sukaina",Undisclosed,0.0
@@ -171,13 +168,16 @@ CandidateID,Candidate,Contributor Location,Amount
 509394,"Nguyen, Katherine",Undisclosed,0.0
 509395,"Khiry Gerbasio, Dina",Undisclosed,0.0
 509396,Patel Blount Morris & Rodriguez Education Matters,Undisclosed,0.0
-509500,Taube Verdibello Williams Walker For Stronger Schools,Undisclosed,0.0
+509500,Taube Verdibello Williams Walker For Stronger Schools,In-state,20062.48
+509500,Taube Verdibello Williams Walker For Stronger Schools,Out-of-state,1400.0
 509537,Rodrigues & Elliott Cte,Undisclosed,0.0
 509625,Vogt Garcia Bahadur & Masongo Leadership That Listens Jc,Undisclosed,0.0
-509651,Dallara Oxman & Angley Together For Tomorrow,Undisclosed,0.0
-509711,Zapata & Bonilla,Undisclosed,0.0
+509651,Dallara Oxman & Angley Together For Tomorrow,In-state,450.0
+509651,Dallara Oxman & Angley Together For Tomorrow,Out-of-state,500.0
+509711,Zapata & Bonilla,In-state,8535.68
 509730,Cubberly Kopacz Hladik & Yacoub Together We Can 2026,Undisclosed,0.0
 509740,"Chan, Ki Sau",Undisclosed,0.0
 509755,Zincavage & De Oliveira Moving East Newark Forward,Undisclosed,0.0
 509819,"Landfield, Stephen",Undisclosed,0.0
 509868,"Martins, Janeth",Undisclosed,0.0
+509910,Paris Viscuso & Pettigrew,Undisclosed,0.0

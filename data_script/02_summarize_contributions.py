@@ -163,6 +163,11 @@ def main(county, year, newsroom, state, data_source, file_format="tsv"):
         "MATHEWS, MARITIZA": "MATHEWS, MARITZA",
         "MURRAY-THOMAS, ADORIAN": "MURRAY-THOMAS, A'DORIAN",
         "POMARES, CARLOS  M": "POMARES, CARLOS",
+        "D`AVELLA, BERNARD J": "D'AVELLA, BERNARD J",
+        "BRAZELL, BILL": "BRAZELL, WILLIAM",
+        "FERRIERA ALMEIDA, DANIELA": "FERREIRA ALMEIDA, DANIELA",
+        "ZEBLOW, JENNIFER": "ZABLOW, JENNIFER",
+        "ZEBLOW , AARON": "ZABLOW, AARON",
     }
     CNTY_MAP = {"HUDSON COUNTY": HC_NAME_MAPPING, "ESSEX COUNTY": EC_NAME_MAPPING}
     cand_info["Candidate"] = cand_info["Candidate"].replace(CNTY_MAP[county])
