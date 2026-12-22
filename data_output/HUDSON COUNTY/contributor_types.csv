@@ -160,7 +160,9 @@ CandidateID,Candidate,Contributor Type,Total Contributions,Number of Contributio
 503499,"Hector, Lorgia",(Unknown),0.0,0
 503500,"Jimenez, Karina",(Unknown),0.0,0
 503501,"Patel, Kanaiyalal",(Unknown),0.0,0
-503536,"Bautista, Ronald",Individual,41802.0,130
+503536,"Bautista, Ronald",Individual,43052.0,133
+503536,"Bautista, Ronald",Political Cmte,391.0,1
+503536,"Bautista, Ronald",Union PAC,2000.0,2
 503558,"Sebik, John Milan",(Unknown),0.0,0
 503570,"Zapata, George",(Unknown),0.0,0
 503571,"Solano, Dennis",(Unknown),0.0,0
@@ -248,12 +250,12 @@ CandidateID,Candidate,Contributor Type,Total Contributions,Number of Contributio
 509393,"Graniere, Anthony",(Unknown),0.0,0
 509394,"Nguyen, Katherine",(Unknown),0.0,0
 509395,"Khiry Gerbasio, Dina",(Unknown),0.0,0
-509396,Patel Blount Morris & Rodriguez Education Matters,(Unknown),0.0,0
+509396,Patel Blount Morris & Rodriguez Education Matters,Individual,1150.0,5
 509500,Taube Verdibello Williams Walker For Stronger Schools,Candidate Committee,5250.0,2
 509500,Taube Verdibello Williams Walker For Stronger Schools,Individual,16211.0,30
 509500,Taube Verdibello Williams Walker For Stronger Schools,Interest,1.0,1
-509537,Rodrigues & Elliott Cte,(Unknown),0.0,0
-509625,Vogt Garcia Bahadur & Masongo Leadership That Listens Jc,(Unknown),0.0,0
+509537,Rodrigues & Elliott Cte,Individual,1919.0,26
+509625,Vogt Garcia Bahadur & Masongo Leadership That Listens Jc,Individual,1150.0,4
 509651,Dallara Oxman & Angley Together For Tomorrow,Individual,950.0,3
 509711,Zapata & Bonilla,Business/Corp,500.0,1
 509711,Zapata & Bonilla,Individual,7536.0,11
@@ -263,4 +265,5 @@ CandidateID,Candidate,Contributor Type,Total Contributions,Number of Contributio
 509755,Zincavage & De Oliveira Moving East Newark Forward,(Unknown),0.0,0
 509819,"Landfield, Stephen",(Unknown),0.0,0
 509868,"Martins, Janeth",(Unknown),0.0,0
-509910,Paris Viscuso & Pettigrew,(Unknown),0.0,0
+509910,Paris Viscuso & Pettigrew,Business/Corp,600.0,1
+509910,Paris Viscuso & Pettigrew,Individual,500.0,1
